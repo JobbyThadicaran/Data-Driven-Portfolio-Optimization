@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+data/
+output/oos_cumulative.png
+.DS_Store
